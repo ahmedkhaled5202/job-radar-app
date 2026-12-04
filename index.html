@@ -24,6 +24,7 @@ main{padding:12px 14px}
 .hits{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
 .hits span{background:#1e293b;color:#7dd3fc;border-radius:99px;padding:2px 9px;font-size:12px;direction:ltr}
 .btn{display:block;text-align:center;margin-top:12px;background:#0ea5e9;color:#06121f;font-weight:700;border-radius:10px;padding:11px;text-decoration:none}
+.fresh{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.chip{font-size:12px;border-radius:99px;padding:3px 10px;background:#1e293b;color:#cbd5e1}.chip.ok{color:#86efac}.chip.old{color:#fbbf24}.chip.dead{color:#f87171}
 .empty{text-align:center;color:#94a3b8;margin-top:40px}
 </style>
 </head>
@@ -31,6 +32,7 @@ main{padding:12px 14px}
 <header>
   <h1>📡 رادار الشغل</h1>
   <div class="sub" id="sub">بيحمّل...</div>
+  <div class="fresh" id="fresh"></div>
   <div class="filters">
     <label>المنصة <select id="plat"><option value="">الكل</option></select></label>
     <label>أقل نقط: <b id="minv">5</b> <input id="min" type="range" min="0" max="60" value="5"></label>
@@ -63,15 +65,27 @@ function render(){
   c.append(t,ti,meta,h,b);root.appendChild(c);
  }
 }
+const FILES=["results_cloud.json","results_local.json"];
+function chip(plat,iso){
+ const c=el("span","chip");const h=iso?(Date.now()-new Date(iso))/3600000:null;
+ if(h===null||!(h>=0)){c.className="chip dead";c.textContent=plat+" · لسه ما اتحدّثش";return c}
+ c.className="chip "+(h<2?"ok":h<6?"old":"dead");
+ c.textContent=plat+" · آخر تحديث "+(ago(iso)||"")+(h>=2?" (الجهاز ممكن يكون مقفول)":"");return c}
 async function load(){
- try{
-  const r=await fetch("results.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();
-  DATA=(j.items||[]).slice().sort((a,b)=>b.found_at.localeCompare(a.found_at));
-  const plats=[...new Set(DATA.map(i=>i.platform))];
-  const sel=$("plat");const cur=sel.value;sel.replaceChildren(new Option("الكل",""));plats.forEach(x=>sel.add(new Option(x,x)));sel.value=cur;
-  $("min").value=Math.max(+$("min").value,0)||j.min_score||5;
-  $("sub").textContent="آخر تحديث: "+new Date(j.updated).toLocaleString("ar-EG")+" · "+DATA.length+" فرصة";
- }catch(e){$("sub").textContent="مفيش اتصال، بيعرض آخر نسخة محفوظة"}
+ let items=[],fresh=[],ok=0;
+ for(const f of FILES){
+  try{
+   const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)continue;
+   const j=await r.json();ok++;
+   items=items.concat(j.items||[]);
+   (j.platforms||[]).forEach(p=>fresh.push([p,j.updated]));
+  }catch(e){}
+ }
+ const seen=new Set();DATA=items.filter(i=>!seen.has(i.uid)&&seen.add(i.uid)).sort((a,b)=>b.found_at.localeCompare(a.found_at));
+ const fr=$("fresh");fr.replaceChildren();fresh.forEach(([p,u])=>fr.appendChild(chip(p,u)));
+ const plats=[...new Set(DATA.map(i=>i.platform))];
+ const sel=$("plat");const cur=sel.value;sel.replaceChildren(new Option("الكل",""));plats.forEach(x=>sel.add(new Option(x,x)));sel.value=cur;
+ $("sub").textContent=ok?(DATA.length+" فرصة"):"مفيش اتصال، بيعرض آخر نسخة محفوظة";
  render();
 }
 $("plat").onchange=render;$("min").oninput=render;
