@@ -1,0 +1,56 @@
+{
+ "updated": "2026-12-04T20:53:08Z",
+ "min_score": 5,
+ "count": 2,
+ "scan_seconds": 27.7,
+ "mode": "local",
+ "platforms": [
+  "مستقل",
+  "خمسات (طلب)"
+ ],
+ "source_counts": {
+  "mostaql": 187,
+  "khamsat": 25
+ },
+ "items": [
+  {
+   "uid": "mostaql-1294214",
+   "platform": "مستقل",
+   "title": "نقل وتشغيل منصة عقارية (React/Vite) من Base44 إلى سيرفرين VPS (Ubuntu) مع قاعدة بيانات",
+   "url": "https://mostaql.com/project/1294214-%D9%86%D9%82%D9%84-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D9%86%D8%B5%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9-reactvite-%D9%85%D9%86-base44-%D8%A5%D9%84%D9%89-%D8%B3%D9%8A%D8%B1%D9%81%D8%B1%D9%8A%D9%86-vps-ubuntu-%D9%85%D8%B9-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA",
+   "budget": "$100.00 · 10 أيام",
+   "competition": "51 عرض",
+   "posted": "2026-11-20 06:47:09",
+   "snippet": "مطلوب مطور Full-Stack / DevOps ذو خبرة عملية لنقل مشروع ويب مبني عبر منصة Base44 (مصدر على GitHub بصيغة React / Vite / Tailwind) وتشغيله بشكل مستقل بالكامل على سيرفرين VPS بنظام Ubuntu (معمارية ARM64) داخل السعودية. نطاق العمل المطلوب (التسليمات): 1. تجهيز السيرفر الأول (Backend Database): إعداد بيئة التشغيل (Node.js أو Python PM2 Nginx). إنشاء قاعدة بيانات (PostgreSQL PostGIS) واستبدال استدعاءات ",
+   "score": 10,
+   "hits": [
+    "PostGIS",
+    "PostgreSQL",
+    "Python"
+   ],
+   "found_at": "2026-12-04T20:53:08Z"
+  },
+  {
+   "uid": "mostaql-1296802",
+   "platform": "مستقل",
+   "title": "تثبيت وإعداد بيئة GIS مفتوحة المصدر (QGIS + PostGIS + QField) مع تدريب",
+   "url": "https://mostaql.com/project/1296802-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D9%8A%D8%A6%D8%A9-gis-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%AF%D8%B1-qgis-postgis-qfield-%D9%85%D8%B9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8",
+   "budget": "$250.00 · 10 أيام",
+   "competition": "9 عروض",
+   "posted": "2026-12-03 11:14:11",
+   "snippet": "نحتاج مختصا في نظم المعلومات الجغرافية لتجهيز محطة عمل واحدة (Windows 11) وجهاز ميداني أندرويد واحد لقسم تخطيط حضري، عن بعد عبر AnyDesk، وبحضور فني من طرفنا في الموقع. المهام: تثبيت QGIS (إصدار LTR) وإعداده مع الإضافات اللازمة ونظام الإحداثيات المعتمد في ليبيا. تثبيت PostgreSQL PostGIS على نفس المحطة، وإنشاء قاعدة بيانات مكانية وربطها بـQGIS، وجدولة نسخ احتياطي تلقائي إلى قرص خارجي. تثبيت QField ع",
+   "score": 41,
+   "hits": [
+    "GIS",
+    "QGIS",
+    "PostGIS",
+    "نظم المعلومات الجغرافية",
+    "مكانية",
+    "إحداثيات",
+    "QField",
+    "PostgreSQL"
+   ],
+   "found_at": "2026-12-04T20:53:06Z"
+  }
+ ]
+}
