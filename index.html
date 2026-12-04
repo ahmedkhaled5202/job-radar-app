@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1220">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<title>رادار الشغل</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1220;color:#e2e8f0;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;padding:0 0 40px}
+header{position:sticky;top:0;background:#0b1220ee;backdrop-filter:blur(6px);padding:12px 14px;border-bottom:1px solid #1e293b;z-index:2}
+h1{font-size:19px;margin:0}.sub{color:#94a3b8;font-size:12px;margin-top:2px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:10px;font-size:13px}
+select,input[type=range]{background:#111a2e;color:#e2e8f0;border:1px solid #1e293b;border-radius:8px;padding:6px}
+input[type=range]{padding:0;accent-color:#38bdf8}
+main{padding:12px 14px}
+.card{background:#111a2e;border:1px solid #1e293b;border-radius:12px;padding:14px;margin-bottom:12px}
+.top{display:flex;gap:10px;font-size:12px;color:#94a3b8;align-items:center}
+.plat{color:#22c55e;font-weight:700}.score{color:#f59e0b;font-weight:700}.age{margin-inline-start:auto}
+.title{display:block;color:#e2e8f0;font-size:17px;font-weight:600;margin:8px 0;line-height:1.5}
+.meta{display:flex;gap:12px;flex-wrap:wrap;color:#cbd5e1;font-size:13px}
+.hits{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.hits span{background:#1e293b;color:#7dd3fc;border-radius:99px;padding:2px 9px;font-size:12px;direction:ltr}
+.btn{display:block;text-align:center;margin-top:12px;background:#0ea5e9;color:#06121f;font-weight:700;border-radius:10px;padding:11px;text-decoration:none}
+.empty{text-align:center;color:#94a3b8;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+  <h1>📡 رادار الشغل</h1>
+  <div class="sub" id="sub">بيحمّل...</div>
+  <div class="filters">
+    <label>المنصة <select id="plat"><option value="">الكل</option></select></label>
+    <label>أقل نقط: <b id="minv">5</b> <input id="min" type="range" min="0" max="60" value="5"></label>
+  </div>
+</header>
+<main id="list"></main>
+<script>
+let DATA=[];
+const $=id=>document.getElementById(id);
+function ago(iso){const s=(Date.now()-new Date(iso))/1000;if(!(s>=0))return"";
+ if(s<3600)return"من "+Math.max(1,Math.round(s/60))+" دقيقة";
+ if(s<86400)return"من "+Math.round(s/3600)+" ساعة";return"من "+Math.round(s/86400)+" يوم";}
+function safeUrl(u){try{const x=new URL(u);return(x.protocol==="https:"||x.protocol==="http:")?x.href:"#"}catch(e){return"#"}}
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e}
+function render(){
+ const p=$("plat").value,m=+$("min").value;$("minv").textContent=m;
+ const items=DATA.filter(i=>(!p||i.platform===p)&&i.score>=m);
+ const root=$("list");root.replaceChildren();
+ if(!items.length){root.appendChild(el("div","empty","مفيش فرص بالفلاتر دي."));return}
+ for(const i of items){
+  const c=el("div","card"),t=el("div","top");
+  t.append(el("span","plat",i.platform),el("span","score","⭐ "+i.score),el("span","age","🕒 "+(ago(i.found_at)||i.posted||"")));
+  const ti=el("span","title",i.title);
+  const meta=el("div","meta");
+  if(i.budget)meta.appendChild(el("span","","💰 "+i.budget));
+  if(i.competition)meta.appendChild(el("span","","👥 "+i.competition));
+  if(i.posted)meta.appendChild(el("span","","نُشر: "+i.posted));
+  const h=el("div","hits");(i.hits||[]).forEach(k=>h.appendChild(el("span","",k)));
+  const b=el("a","btn","افتح الإعلان");b.href=safeUrl(i.url);b.target="_blank";b.rel="noopener noreferrer";
+  c.append(t,ti,meta,h,b);root.appendChild(c);
+ }
+}
+async function load(){
+ try{
+  const r=await fetch("results.json?t="+Date.now(),{cache:"no-store"});const j=await r.json();
+  DATA=(j.items||[]).slice().sort((a,b)=>b.found_at.localeCompare(a.found_at));
+  const plats=[...new Set(DATA.map(i=>i.platform))];
+  const sel=$("plat");const cur=sel.value;sel.replaceChildren(new Option("الكل",""));plats.forEach(x=>sel.add(new Option(x,x)));sel.value=cur;
+  $("min").value=Math.max(+$("min").value,0)||j.min_score||5;
+  $("sub").textContent="آخر تحديث: "+new Date(j.updated).toLocaleString("ar-EG")+" · "+DATA.length+" فرصة";
+ }catch(e){$("sub").textContent="مفيش اتصال، بيعرض آخر نسخة محفوظة"}
+ render();
+}
+$("plat").onchange=render;$("min").oninput=render;
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+load();
+</script>
+</body>
+</html>

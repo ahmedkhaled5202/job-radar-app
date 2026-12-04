@@ -1,0 +1,77 @@
+{
+ "updated": "2026-12-04T20:20:46Z",
+ "min_score": 5,
+ "count": 4,
+ "scan_seconds": 17.1,
+ "source_counts": {
+  "mostaql": 0,
+  "khamsat": 0,
+  "freelancer": 71
+ },
+ "items": [
+  {
+   "uid": "freelancer-40850772",
+   "platform": "Freelancer.com",
+   "title": "Comprehensive GIS Layer Digitization",
+   "url": "https://www.freelancer.com/projects/arcgis/Comprehensive-GIS-Layer-Digitization",
+   "budget": "$8–$13/hr",
+   "competition": "4 bids",
+   "posted": "2026-12-04 19:28 UTC",
+   "snippet": "I need to turn a collection of scanned paper maps, high-resolution satellite or aerial imagery, and ",
+   "score": 10,
+   "hits": [
+    "GIS",
+    "digitiz"
+   ],
+   "found_at": "2026-12-04T20:20:46Z"
+  },
+  {
+   "uid": "freelancer-40848699",
+   "platform": "Freelancer.com",
+   "title": "Build AI GIS Survey Platform",
+   "url": "https://www.freelancer.com/projects/python/Build-GIS-Survey-Platform",
+   "budget": "$30–$250",
+   "competition": "243 bids",
+   "posted": "2026-12-03 13:59 UTC",
+   "snippet": "We are looking to develop a basic web-based survey platform for election research and public opinion",
+   "score": 8,
+   "hits": [
+    "GIS",
+    "survey"
+   ],
+   "found_at": "2026-12-04T20:20:46Z"
+  },
+  {
+   "uid": "freelancer-40847412",
+   "platform": "Freelancer.com",
+   "title": "AI GIS Election Survey Platform",
+   "url": "https://www.freelancer.com/projects/ai-development/GIS-Election-Survey-Platform",
+   "budget": "$8–$13/hr",
+   "competition": "55 bids",
+   "posted": "2026-12-02 20:18 UTC",
+   "snippet": "Job Title: Looking for AI Developers to Build an AI-Based GIS Survey Platform\n\nI am looking for an e",
+   "score": 8,
+   "hits": [
+    "GIS",
+    "survey"
+   ],
+   "found_at": "2026-12-04T20:20:46Z"
+  },
+  {
+   "uid": "freelancer-40849937",
+   "platform": "Freelancer.com",
+   "title": "Structural Quantity Takeoff & BOQ Preparation",
+   "url": "https://www.freelancer.com/projects/autocad/Structural-Quantity-Takeoff-BOQ",
+   "budget": "$8–$13/hr",
+   "competition": "12 bids",
+   "posted": "2026-12-04 08:04 UTC",
+   "snippet": "I have a full set of structural drawings in both PDF and DWG format and need an accurate quantity ta",
+   "score": 7,
+   "hits": [
+    "DWG",
+    "BOQ"
+   ],
+   "found_at": "2026-12-04T20:20:46Z"
+  }
+ ]
+}
