@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-05T08:45:31Z",
+ "updated": "2026-12-05T09:00:23Z",
  "min_score": 5,
  "count": 3,
- "scan_seconds": 40.0,
+ "scan_seconds": 31.4,
  "mode": "local",
  "platforms": [
   "مستقل",
   "خمسات (طلب)"
  ],
  "source_counts": {
-  "mostaql": 0,
+  "mostaql": 187,
   "khamsat": 25
  },
  "items": [
