@@ -1,16 +1,46 @@
 {
- "updated": "2026-12-05T11:46:26Z",
+ "updated": "2026-12-05T20:21:04Z",
  "min_score": 5,
- "count": 6,
- "scan_seconds": 10.7,
+ "count": 8,
+ "scan_seconds": 10.5,
  "mode": "cloud",
  "platforms": [
   "Freelancer.com"
  ],
  "source_counts": {
-  "freelancer": 70
+  "freelancer": 72
  },
  "items": [
+  {
+   "uid": "freelancer-40852163",
+   "platform": "Freelancer.com",
+   "title": "GIS Zoning Map Analysis -- 2",
+   "url": "https://www.freelancer.com/projects/geographical-information-system/GIS-Zoning-Map-Analysis-40852163",
+   "budget": "$250–$750",
+   "competition": "36 bids",
+   "posted": "2026-12-05 19:47 UTC",
+   "snippet": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis",
+   "score": 6,
+   "hits": [
+    "GIS"
+   ],
+   "found_at": "2026-12-05T20:21:04Z"
+  },
+  {
+   "uid": "freelancer-40852162",
+   "platform": "Freelancer.com",
+   "title": "GIS Zoning Map Analysis",
+   "url": "https://www.freelancer.com/projects/geographical-information-system/GIS-Zoning-Map-Analysis",
+   "budget": "$250–$750",
+   "competition": "35 bids",
+   "posted": "2026-12-05 19:47 UTC",
+   "snippet": "I need a detailed analysis of a GIS zoning map for a specific neighborhood or district. The analysis",
+   "score": 6,
+   "hits": [
+    "GIS"
+   ],
+   "found_at": "2026-12-05T20:21:04Z"
+  },
   {
    "uid": "freelancer-40851190",
    "platform": "Freelancer.com",
