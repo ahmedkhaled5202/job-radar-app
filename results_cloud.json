@@ -1,16 +1,48 @@
 {
- "updated": "2026-12-04T20:42:42Z",
+ "updated": "2026-12-05T11:46:26Z",
  "min_score": 5,
- "count": 4,
- "scan_seconds": 10.8,
+ "count": 6,
+ "scan_seconds": 10.7,
  "mode": "cloud",
  "platforms": [
   "Freelancer.com"
  ],
  "source_counts": {
-  "freelancer": 71
+  "freelancer": 70
  },
  "items": [
+  {
+   "uid": "freelancer-40851190",
+   "platform": "Freelancer.com",
+   "title": "AutoCAD Civil 3D Expert Required – Integrated Residential Subdivision Development",
+   "url": "https://www.freelancer.com/projects/autocad/AutoCAD-Civil-Expert-Required-Integrated",
+   "budget": "$70–$84",
+   "competition": "13 bids",
+   "posted": "2026-12-05 04:29 UTC",
+   "snippet": "I am looking for an experienced Autodesk Civil 3D professional to provide hands-on technical assista",
+   "score": 7,
+   "hits": [
+    "AutoCAD",
+    "Civil 3D"
+   ],
+   "found_at": "2026-12-05T11:46:26Z"
+  },
+  {
+   "uid": "freelancer-40851592",
+   "platform": "Freelancer.com",
+   "title": "Roof Area Calculation from Existing DWG Drawings -- 2",
+   "url": "https://www.freelancer.com/projects/autocad/Roof-Area-Calculation-from-Existing-40851592",
+   "budget": "$52–$104",
+   "competition": "17 bids",
+   "posted": "2026-12-05 14:49 UTC",
+   "snippet": "I need a qualified architectural technician, surveyor, or CAD technician to calculate roof areas for",
+   "score": 5,
+   "hits": [
+    "DWG",
+    "survey"
+   ],
+   "found_at": "2026-12-05T11:46:26Z"
+  },
   {
    "uid": "freelancer-40850772",
    "platform": "Freelancer.com",
