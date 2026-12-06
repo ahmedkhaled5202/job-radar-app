@@ -72,17 +72,17 @@ function chip(plat,iso){
  c.className="chip "+(h<2?"ok":h<6?"old":"dead");
  c.textContent=plat+" · آخر تحديث "+(ago(iso)||"")+(h>=2?" (الجهاز ممكن يكون مقفول)":"");return c}
 async function load(){
- let items=[],fresh=[],ok=0;
+ let items=[],fresh=new Map(),ok=0;
  for(const f of FILES){
   try{
    const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)continue;
    const j=await r.json();ok++;
    items=items.concat(j.items||[]);
-   (j.platforms||[]).forEach(p=>fresh.push([p,j.updated]));
+   (j.platforms||[]).forEach(p=>{if(!fresh.has(p)||String(j.updated)>String(fresh.get(p)))fresh.set(p,j.updated)});
   }catch(e){}
  }
  const seen=new Set();DATA=items.filter(i=>!seen.has(i.uid)&&seen.add(i.uid)).sort((a,b)=>b.found_at.localeCompare(a.found_at));
- const fr=$("fresh");fr.replaceChildren();fresh.forEach(([p,u])=>fr.appendChild(chip(p,u)));
+ const fr=$("fresh");fr.replaceChildren();fresh.forEach((u,p)=>fr.appendChild(chip(p,u)));
  const plats=[...new Set(DATA.map(i=>i.platform))];
  const sel=$("plat");const cur=sel.value;sel.replaceChildren(new Option("الكل",""));plats.forEach(x=>sel.add(new Option(x,x)));sel.value=cur;
  $("sub").textContent=ok?(DATA.length+" فرصة"):"مفيش اتصال، بيعرض آخر نسخة محفوظة";
