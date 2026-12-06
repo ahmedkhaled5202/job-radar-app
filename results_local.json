@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-06T22:05:02Z",
+ "updated": "2026-12-06T22:12:08Z",
  "min_score": 5,
  "count": 3,
- "scan_seconds": 27.2,
+ "scan_seconds": 32.3,
  "mode": "local",
  "platforms": [
   "مستقل",
-  "خمسات (طلب)"
+  "خمسات (طلب)",
+  "Freelancer.com"
  ],
  "source_counts": {
   "mostaql": 191,
-  "khamsat": 25
+  "khamsat": 25,
+  "freelancer": 72
  },
  "items": [
   {
