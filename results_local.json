@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T15:56:36Z",
+ "updated": "2026-12-06T16:11:36Z",
  "min_score": 5,
  "count": 3,
- "scan_seconds": 0.1,
+ "scan_seconds": 0.4,
  "mode": "local",
  "platforms": [
   "مستقل",
