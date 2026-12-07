@@ -65,20 +65,22 @@ function render(){
   c.append(t,ti,meta,h,b);root.appendChild(c);
  }
 }
-const FILES=["results_cloud.json","results_local.json"];
+const FILES=["results_local.json","results_cloud.json"]; // local first = authoritative; cloud is archived fallback
 function chip(plat,iso){
  const c=el("span","chip");const h=iso?(Date.now()-new Date(iso))/3600000:null;
  if(h===null||!(h>=0)){c.className="chip dead";c.textContent=plat+" · لسه ما اتحدّثش";return c}
  c.className="chip "+(h<2?"ok":h<6?"old":"dead");
  c.textContent=plat+" · آخر تحديث "+(ago(iso)||"")+(h>=2?" (الجهاز ممكن يكون مقفول)":"");return c}
 async function load(){
- let items=[],fresh=new Map(),ok=0;
+ let items=[],fresh=new Map(),ok=0,owned=new Set();
  for(const f of FILES){
   try{
    const r=await fetch(f+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)continue;
    const j=await r.json();ok++;
-   items=items.concat(j.items||[]);
-   (j.platforms||[]).forEach(p=>{if(!fresh.has(p)||String(j.updated)>String(fresh.get(p)))fresh.set(p,j.updated)});
+   const plats=j.platforms||[];
+   items=items.concat((j.items||[]).filter(i=>!owned.has(i.platform)));
+   plats.forEach(p=>{if(!fresh.has(p))fresh.set(p,j.updated)});
+   plats.forEach(p=>owned.add(p));
   }catch(e){}
  }
  const seen=new Set();DATA=items.filter(i=>!seen.has(i.uid)&&seen.add(i.uid)).sort((a,b)=>b.found_at.localeCompare(a.found_at));
