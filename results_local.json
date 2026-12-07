@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-07T22:31:04Z",
+ "updated": "2026-12-07T22:47:16Z",
  "min_score": 5,
- "count": 4,
- "scan_seconds": 28.8,
+ "count": 5,
+ "scan_seconds": 41.0,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -10,11 +10,27 @@
   "Freelancer.com"
  ],
  "source_counts": {
-  "mostaql": 191,
+  "mostaql": 0,
   "khamsat": 25,
-  "freelancer": 72
+  "freelancer": 0
  },
  "items": [
+  {
+   "uid": "khamsat-801356",
+   "platform": "خمسات (طلب)",
+   "title": "أريد عمل ملف اوتوكاد لمدينه جامعيه من خرائط قوقل",
+   "url": "https://khamsat.com/community/requests/801356-%D8%A3%D8%B1%D9%8A%D8%AF-%D8%B9%D9%85%D9%84-%D9%85%D9%84%D9%81-%D8%A7%D9%88%D8%AA%D9%88%D9%83%D8%A7%D8%AF-%D9%84%D9%85%D8%AF%D9%8A%D9%86%D9%87-%D8%AC%D8%A7%D9%85%D8%B9%D9%8A%D9%87-%D9%85%D9%86-%D8%AE%D8%B1%D8%A7%D8%A6%D8%B7-%D9%82%D9%88%D9%82%D9%84",
+   "budget": "",
+   "competition": "",
+   "posted": "منذ 11 يوم وساعتين",
+   "snippet": "",
+   "score": 7,
+   "hits": [
+    "خرائط",
+    "اوتوكاد"
+   ],
+   "found_at": "2026-12-07T22:47:16Z"
+  },
   {
    "uid": "mostaql-1297635",
    "platform": "مستقل",
