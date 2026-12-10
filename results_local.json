@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T09:29:08Z",
+ "updated": "2026-12-10T09:45:09Z",
  "min_score": 5,
- "count": 5,
- "scan_seconds": 21.0,
+ "count": 6,
+ "scan_seconds": 21.5,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -15,6 +15,21 @@
   "freelancer": 68
  },
  "items": [
+  {
+   "uid": "freelancer-40859214",
+   "platform": "Freelancer.com",
+   "title": "Salesforce Telecom API Integration Specialist",
+   "url": "https://www.freelancer.com/projects/api-integration/Salesforce-Telecom-API-Integration",
+   "budget": "$1–$4/hr",
+   "competition": "14 bids",
+   "posted": "2026-12-10 03:42 UTC",
+   "snippet": "Experienced Salesforce Developer – API Integration Project\n\nWe are looking for an experienced Salesf",
+   "score": 5,
+   "hits": [
+    "telecom"
+   ],
+   "found_at": "2026-12-10T09:45:09Z"
+  },
   {
    "uid": "khamsat-801356",
    "platform": "خمسات (طلب)",
