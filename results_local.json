@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T17:57:19Z",
+ "updated": "2026-12-10T18:13:20Z",
  "min_score": 5,
- "count": 6,
- "scan_seconds": 32.1,
+ "count": 8,
+ "scan_seconds": 32.8,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -10,11 +10,41 @@
   "Freelancer.com"
  ],
  "source_counts": {
-  "mostaql": 189,
+  "mostaql": 191,
   "khamsat": 25,
-  "freelancer": 67
+  "freelancer": 68
  },
  "items": [
+  {
+   "uid": "mostaql-1298276",
+   "platform": "مستقل",
+   "title": "تعليم QGIS في تطبيقات الزراعة الدقيقة (التربة، الإجهاد، التسميد)",
+   "url": "https://mostaql.com/project/1298276-%D8%AA%D8%B9%D9%84%D9%8A%D9%85-qgis-%D9%81%D9%8A-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D8%AC%D9%87%D8%A7%D8%AF-%D8%A7%D9%84%D8%AA%D8%B3%D9%85%D9%8A%D8%AF",
+   "budget": "$250.00",
+   "competition": "أضف أول عرض",
+   "posted": "2026-12-10 17:57:27",
+   "snippet": "وصف المشروع: السلام عليكم، أنا مهندس زراعي (ذو خلفية تقليدية)، وأرغب في تعلم برنامج QGIS من البداية وتوظيفه في التطبيقات الزراعية العملية (الزراعة الدقيقة) لتطوير مهاراتي المهنية. أبحث عن مدرب متمكن لتقديم جلسات تدريب فردية مباشرة (أونلاين عبر Zoom أو Meet) باللغة العربية، بأسلوب عملي مبسط خطوة بخطوة. أهم المواضيع التي أود التركيز عليها والتطبيق عليها عمليا: أساسيات التعامل مع البرنامج وتحديد حدود",
+   "score": 7,
+   "hits": [
+    "QGIS"
+   ],
+   "found_at": "2026-12-10T18:13:20Z"
+  },
+  {
+   "uid": "freelancer-40860312",
+   "platform": "Freelancer.com",
+   "title": "Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Drawn Map",
+   "url": "https://www.freelancer.com/projects/geolocation/Project-Title-GIS-OSINT-Specialist",
+   "budget": "$250–$750",
+   "competition": "26 bids",
+   "posted": "2026-12-10 18:07 UTC",
+   "snippet": "Project Title: GIS / OSINT Specialist Needed to Geolocate a Property in Pennsylvania from a Hand-Dra",
+   "score": 6,
+   "hits": [
+    "GIS"
+   ],
+   "found_at": "2026-12-10T18:13:20Z"
+  },
   {
    "uid": "freelancer-40859214",
    "platform": "Freelancer.com",
