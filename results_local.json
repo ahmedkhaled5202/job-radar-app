@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:13:08Z",
+ "updated": "2026-12-10T09:29:08Z",
  "min_score": 5,
  "count": 5,
  "scan_seconds": 21.0,
@@ -12,7 +12,7 @@
  "source_counts": {
   "mostaql": 189,
   "khamsat": 25,
-  "freelancer": 69
+  "freelancer": 68
  },
  "items": [
   {
