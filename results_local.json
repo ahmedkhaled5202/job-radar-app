@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-10T18:13:20Z",
+ "updated": "2026-12-10T18:28:19Z",
  "min_score": 5,
  "count": 8,
- "scan_seconds": 32.8,
+ "scan_seconds": 31.7,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -12,7 +12,7 @@
  "source_counts": {
   "mostaql": 191,
   "khamsat": 25,
-  "freelancer": 68
+  "freelancer": 67
  },
  "items": [
   {
