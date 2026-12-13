@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-11T12:48:12Z",
+ "updated": "2026-12-13T03:19:44Z",
  "min_score": 5,
- "count": 8,
- "scan_seconds": 25.0,
+ "count": 10,
+ "scan_seconds": 23.8,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -11,10 +11,42 @@
  ],
  "source_counts": {
   "mostaql": 189,
-  "khamsat": 25,
-  "freelancer": 67
+  "khamsat": 0,
+  "freelancer": 61
  },
  "items": [
+  {
+   "uid": "mostaql-1298427",
+   "platform": "مستقل",
+   "title": "تطوير نظام قراءة مخططات DWG/DXF معمارية بدقة لتحويلها إلى نموذج ثلاثي الأبعاد",
+   "url": "https://mostaql.com/project/1298427-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D8%AE%D8%B7%D8%B7%D8%A7%D8%AA-dwgdxf-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AF%D9%82%D8%A9-%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF",
+   "budget": "$250.00 · 15 يوما",
+   "competition": "10 عروض",
+   "posted": "2026-12-11 18:05:13",
+   "snippet": "لدينا أداة ويب تنشئ جولة تفاعلية ثلاثية الأبعاد من مخطط فيلا بصيغة DWG أو DXF، وتعمل بالكامل داخل المتصفح دون خادم. الأداة تعمل، والعرض ثلاثي الأبعاد والأثاث والواجهات جاهزة. المشكلة في قراءة المخطط نفسه: النتيجة لا تطابق المخطط الأصلي بدقة. المشكلات الحالية: جدران وقواطع رفيعة لا تقرأ، وفتحات تقرأ أبوابا وهي ليست كذلك. نوافذ مرسومة داخل الجدار تضيع. الدرج: القلبات الموزعة على أكثر من طبقة، واتجاه",
+   "score": 6,
+   "hits": [
+    "DWG",
+    "DXF"
+   ],
+   "found_at": "2026-12-12T11:02:57Z"
+  },
+  {
+   "uid": "freelancer-40859152",
+   "platform": "Freelancer.com",
+   "title": "AutoCAD & SketchUp Architect Needed: Coastal Karnataka/Kerala Heritage Home",
+   "url": "https://www.freelancer.com/projects/autocad/Built-Floor-Plans-Model",
+   "budget": "$250–$750",
+   "competition": "178 bids",
+   "posted": "2026-12-12 04:09 UTC",
+   "snippet": "I need an experienced AutoCAD and SketchUp architect/drafter to revise existing .dwg drawings and bu",
+   "score": 7,
+   "hits": [
+    "AutoCAD",
+    "DWG"
+   ],
+   "found_at": "2026-12-12T11:02:57Z"
+  },
   {
    "uid": "mostaql-1298276",
    "platform": "مستقل",
