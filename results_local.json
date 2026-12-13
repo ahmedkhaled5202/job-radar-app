@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-13T18:04:47Z",
+ "updated": "2026-12-13T18:22:35Z",
  "min_score": 5,
  "count": 11,
- "scan_seconds": 25.3,
+ "scan_seconds": 194.7,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -10,9 +10,9 @@
   "Freelancer.com"
  ],
  "source_counts": {
-  "mostaql": 187,
+  "mostaql": 0,
   "khamsat": 0,
-  "freelancer": 61
+  "freelancer": 0
  },
  "items": [
   {
