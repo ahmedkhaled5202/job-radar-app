@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14T03:49:43Z",
+ "updated": "2026-12-14T04:04:42Z",
  "min_score": 5,
- "count": 11,
- "scan_seconds": 22.8,
+ "count": 12,
+ "scan_seconds": 21.3,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -15,6 +15,21 @@
   "freelancer": 61
  },
  "items": [
+  {
+   "uid": "freelancer-40865293",
+   "platform": "Freelancer.com",
+   "title": "Motorcycle CAD Engineering and Panel Design",
+   "url": "https://www.freelancer.com/projects/cad-solidworks/Motorcycle-CAD-Engineering-Panel-Design",
+   "budget": "$406–$812",
+   "competition": "4 bids",
+   "posted": "2026-12-14 03:51 UTC",
+   "snippet": "Motorcycle Surface B/C, Fibre Panel Mountings & Chassis CAD Engineering\n\nWe are developing a motorcy",
+   "score": 7,
+   "hits": [
+    "fibre"
+   ],
+   "found_at": "2026-12-14T04:04:42Z"
+  },
   {
    "uid": "mostaql-1298786",
    "platform": "مستقل",
