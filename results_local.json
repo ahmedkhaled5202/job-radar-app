@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T14:49:44Z",
+ "updated": "2026-12-15T15:04:54Z",
  "min_score": 5,
- "count": 14,
- "scan_seconds": 23.6,
+ "count": 15,
+ "scan_seconds": 33.7,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -15,6 +15,21 @@
   "freelancer": 60
  },
  "items": [
+  {
+   "uid": "freelancer-40868140",
+   "platform": "Freelancer.com",
+   "title": "B2B Telecom Sales Reps Needed",
+   "url": "https://www.freelancer.com/projects/b2b-marketing/Telecom-Sales-Reps-Needed",
+   "budget": "$30–$250",
+   "competition": "8 bids",
+   "posted": "2026-12-15 14:55 UTC",
+   "snippet": "I'm seeking experienced B2B sales representatives to sell our business internet and phone system sol",
+   "score": 5,
+   "hits": [
+    "telecom"
+   ],
+   "found_at": "2026-12-15T15:04:54Z"
+  },
   {
    "uid": "freelancer-40867515",
    "platform": "Freelancer.com",
