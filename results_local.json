@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T08:04:49Z",
+ "updated": "2026-12-15T08:19:41Z",
  "min_score": 5,
- "count": 13,
- "scan_seconds": 29.1,
+ "count": 14,
+ "scan_seconds": 20.9,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -15,6 +15,21 @@
   "freelancer": 58
  },
  "items": [
+  {
+   "uid": "freelancer-40867515",
+   "platform": "Freelancer.com",
+   "title": "Natural Fibre Activewear Design Partner -- 2",
+   "url": "https://www.freelancer.com/projects/technical-drawing-tech-pack/Natural-Fibre-Activewear-Design-Partner",
+   "budget": "$8–$14/hr",
+   "competition": "2 bids",
+   "posted": "2026-12-15 08:15 UTC",
+   "snippet": "I am building a natural fibre activewear brand and looking for an experienced fashion designer to he",
+   "score": 7,
+   "hits": [
+    "fibre"
+   ],
+   "found_at": "2026-12-15T08:19:41Z"
+  },
   {
    "uid": "mostaql-1299030",
    "platform": "مستقل",
