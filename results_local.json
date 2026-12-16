@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T11:19:44Z",
+ "updated": "2026-12-16T11:34:48Z",
  "min_score": 5,
- "count": 15,
- "scan_seconds": 22.8,
+ "count": 16,
+ "scan_seconds": 26.1,
  "mode": "local",
  "platforms": [
   "مستقل",
@@ -15,6 +15,21 @@
   "freelancer": 61
  },
  "items": [
+  {
+   "uid": "freelancer-40869671",
+   "platform": "Freelancer.com",
+   "title": "Canada Telecom Coordination Support",
+   "url": "https://www.freelancer.com/projects/telecome/Canada-Telecom-Coordination-Support",
+   "budget": "$30–$250",
+   "competition": "0 bids",
+   "posted": "2026-12-16 11:31 UTC",
+   "snippet": "Location: Canada (Remote with local coordination)\nProject Expenses: Fully Covered\n\nAbout Us\n\nWe are ",
+   "score": 5,
+   "hits": [
+    "telecom"
+   ],
+   "found_at": "2026-12-16T11:34:48Z"
+  },
   {
    "uid": "freelancer-40868140",
    "platform": "Freelancer.com",
