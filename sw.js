@@ -1,6 +1,12 @@
-const SHELL = "radar-shell-v4";
+const SHELL = "radar-shell-v5";
 const FILES = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES))); self.skipWaiting(); });
+self.addEventListener("install", e => {
+  e.waitUntil(
+    caches.open(SHELL)
+      .then(c => Promise.all(FILES.map(u => fetch(new Request(u, { cache: "reload" })).then(r => (r && r.ok) ? c.put(u, r) : null))))
+      .then(() => self.skipWaiting())
+  );
+});
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== SHELL).map(k => caches.delete(k)))));
   self.clients.claim();
